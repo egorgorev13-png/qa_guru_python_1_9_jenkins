@@ -1,0 +1,4 @@
+
+ПОЛНЫЙ URL ДЛЯ ПОДКЛЮЧЕНИЯ: https://user1:******@selenoid.autotests.cloud/wd/hub
+ЛОГИН ИЗ .ENV: 'user1'
+ПАРОЛЬ ИЗ .ENV: '1234'
